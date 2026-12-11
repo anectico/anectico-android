@@ -1,0 +1,778 @@
+public final class com/anectico/sdk/AgentRun {
+	public final fun end ()Z
+	public final fun end (Lcom/anectico/sdk/AgentRunTerminalStatus;)Z
+	public final fun end (Lcom/anectico/sdk/AgentRunTerminalStatus;Ljava/lang/String;)Z
+	public static synthetic fun end$default (Lcom/anectico/sdk/AgentRun;Lcom/anectico/sdk/AgentRunTerminalStatus;Ljava/lang/String;ILjava/lang/Object;)Z
+}
+
+public final class com/anectico/sdk/AgentRunOptions {
+	public synthetic fun <init> (Lcom/anectico/sdk/AgentRunOptions$Builder;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAgentId ()Ljava/lang/String;
+	public final fun getAgentVersion ()Ljava/lang/String;
+	public final fun getConversationId ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/AgentRunOptions$Builder {
+	public fun <init> ()V
+	public final fun agentId (Ljava/lang/String;)Lcom/anectico/sdk/AgentRunOptions$Builder;
+	public final fun agentVersion (Ljava/lang/String;)Lcom/anectico/sdk/AgentRunOptions$Builder;
+	public final fun build ()Lcom/anectico/sdk/AgentRunOptions;
+	public final fun conversationId (Ljava/lang/String;)Lcom/anectico/sdk/AgentRunOptions$Builder;
+	public final fun getAgentId ()Ljava/lang/String;
+	public final fun getAgentVersion ()Ljava/lang/String;
+	public final fun getConversationId ()Ljava/lang/String;
+	public final fun setAgentId (Ljava/lang/String;)V
+	public final fun setAgentVersion (Ljava/lang/String;)V
+	public final fun setConversationId (Ljava/lang/String;)V
+}
+
+public final class com/anectico/sdk/AgentRunTerminalStatus : java/lang/Enum {
+	public static final field CANCELLED Lcom/anectico/sdk/AgentRunTerminalStatus;
+	public static final field COMPLETED Lcom/anectico/sdk/AgentRunTerminalStatus;
+	public static final field FAILED Lcom/anectico/sdk/AgentRunTerminalStatus;
+	public static final field MAX_STEPS Lcom/anectico/sdk/AgentRunTerminalStatus;
+	public static final field TIMED_OUT Lcom/anectico/sdk/AgentRunTerminalStatus;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/anectico/sdk/AgentRunTerminalStatus;
+	public static fun values ()[Lcom/anectico/sdk/AgentRunTerminalStatus;
+}
+
+public final class com/anectico/sdk/AnalyticsStats {
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDelivered ()J
+	public final fun getDropped ()J
+	public final fun getQueued ()J
+	public final fun getRecorded ()J
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/Anectico {
+	public static final field INSTANCE Lcom/anectico/sdk/Anectico;
+	public static final fun addBreadcrumb (Ljava/lang/String;Ljava/lang/String;)V
+	public static final fun addBreadcrumb (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+	public static final fun addBreadcrumb (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;)V
+	public static synthetic fun addBreadcrumb$default (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;ILjava/lang/Object;)V
+	public static final fun capture (Ljava/lang/String;)Ljava/lang/String;
+	public static final fun capture (Ljava/lang/String;Ljava/util/Map;)Ljava/lang/String;
+	public static final fun capture (Ljava/lang/String;Ljava/util/Map;Lcom/anectico/sdk/CaptureOptions;)Ljava/lang/String;
+	public static synthetic fun capture$default (Ljava/lang/String;Ljava/util/Map;Lcom/anectico/sdk/CaptureOptions;ILjava/lang/Object;)Ljava/lang/String;
+	public static final fun captureError (Ljava/lang/Throwable;)Lcom/anectico/sdk/ErrorCaptureResult;
+	public static final fun captureError (Ljava/lang/Throwable;Lcom/anectico/sdk/ErrorCaptureOptions;)Lcom/anectico/sdk/ErrorCaptureResult;
+	public static synthetic fun captureError$default (Ljava/lang/Throwable;Lcom/anectico/sdk/ErrorCaptureOptions;ILjava/lang/Object;)Lcom/anectico/sdk/ErrorCaptureResult;
+	public static final fun captureLog (Ljava/lang/String;)Ljava/lang/String;
+	public static final fun captureLog (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+	public static final fun captureLog (Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;)Ljava/lang/String;
+	public static synthetic fun captureLog$default (Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;ILjava/lang/Object;)Ljava/lang/String;
+	public static final fun captureMessage (Ljava/lang/String;)Lcom/anectico/sdk/ErrorCaptureResult;
+	public static final fun captureMessage (Ljava/lang/String;Ljava/lang/String;)Lcom/anectico/sdk/ErrorCaptureResult;
+	public static final fun captureMessage (Ljava/lang/String;Ljava/lang/String;Lcom/anectico/sdk/ErrorCaptureOptions;)Lcom/anectico/sdk/ErrorCaptureResult;
+	public static synthetic fun captureMessage$default (Ljava/lang/String;Ljava/lang/String;Lcom/anectico/sdk/ErrorCaptureOptions;ILjava/lang/Object;)Lcom/anectico/sdk/ErrorCaptureResult;
+	public static final fun clearUser ()V
+	public static final fun configure (Landroid/content/Context;Lcom/anectico/sdk/AnecticoOptions;)V
+	public final fun flush (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public static final fun getDistinctId ()Ljava/lang/String;
+	public static final fun getFlags ()Lcom/anectico/sdk/FlagsClient;
+	public static final fun getSessionId ()Ljava/lang/String;
+	public static final fun getSurveys ()Lcom/anectico/sdk/SurveysClient;
+	public static final fun group (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+	public static final fun group (Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;)Ljava/lang/String;
+	public static final fun group (Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Lcom/anectico/sdk/CaptureOptions;)Ljava/lang/String;
+	public static synthetic fun group$default (Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Lcom/anectico/sdk/CaptureOptions;ILjava/lang/Object;)Ljava/lang/String;
+	public static final fun identify (Ljava/lang/String;)Ljava/lang/String;
+	public static final fun identify (Ljava/lang/String;Ljava/util/Map;)Ljava/lang/String;
+	public static final fun identify (Ljava/lang/String;Ljava/util/Map;Lcom/anectico/sdk/CaptureOptions;)Ljava/lang/String;
+	public static synthetic fun identify$default (Ljava/lang/String;Ljava/util/Map;Lcom/anectico/sdk/CaptureOptions;ILjava/lang/Object;)Ljava/lang/String;
+	public static final fun onDeliveryError (Lcom/anectico/sdk/DeliveryErrorListener;)V
+	public static final fun onEventOutcome (Lcom/anectico/sdk/EventOutcomeListener;)V
+	public static final fun optIn ()Z
+	public static final fun optOut ()Z
+	public static final fun propagationHeaders ()Ljava/util/Map;
+	public static final fun reset ()V
+	public static final fun screen (Ljava/lang/String;)Ljava/lang/String;
+	public static final fun screen (Ljava/lang/String;Ljava/util/Map;)Ljava/lang/String;
+	public static final fun screen (Ljava/lang/String;Ljava/util/Map;Lcom/anectico/sdk/CaptureOptions;)Ljava/lang/String;
+	public static synthetic fun screen$default (Ljava/lang/String;Ljava/util/Map;Lcom/anectico/sdk/CaptureOptions;ILjava/lang/Object;)Ljava/lang/String;
+	public static final fun setUser (Lcom/anectico/sdk/AnecticoUser;)V
+	public final fun shutdown (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public static final fun startAgentRun (Ljava/lang/String;)Lcom/anectico/sdk/AgentRun;
+	public static final fun startAgentRun (Ljava/lang/String;Lcom/anectico/sdk/AgentRunOptions;)Lcom/anectico/sdk/AgentRun;
+	public static synthetic fun startAgentRun$default (Ljava/lang/String;Lcom/anectico/sdk/AgentRunOptions;ILjava/lang/Object;)Lcom/anectico/sdk/AgentRun;
+	public static final fun stats ()Lcom/anectico/sdk/AnalyticsStats;
+}
+
+public final class com/anectico/sdk/AnecticoConfigurationException : java/lang/IllegalStateException {
+}
+
+public final class com/anectico/sdk/AnecticoDsl {
+	public static final fun AgentRunOptions (Lkotlin/jvm/functions/Function1;)Lcom/anectico/sdk/AgentRunOptions;
+	public static synthetic fun AgentRunOptions$default (Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lcom/anectico/sdk/AgentRunOptions;
+	public static final fun AnecticoOptions (Ljava/lang/String;Lkotlin/jvm/functions/Function1;)Lcom/anectico/sdk/AnecticoOptions;
+	public static synthetic fun AnecticoOptions$default (Ljava/lang/String;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lcom/anectico/sdk/AnecticoOptions;
+	public static final fun AnecticoUser (Lkotlin/jvm/functions/Function1;)Lcom/anectico/sdk/AnecticoUser;
+	public static final fun ErrorCaptureOptions (Lkotlin/jvm/functions/Function1;)Lcom/anectico/sdk/ErrorCaptureOptions;
+}
+
+public final class com/anectico/sdk/AnecticoLogLevel : java/lang/Enum {
+	public static final field DEBUG Lcom/anectico/sdk/AnecticoLogLevel;
+	public static final field ERROR Lcom/anectico/sdk/AnecticoLogLevel;
+	public static final field INFO Lcom/anectico/sdk/AnecticoLogLevel;
+	public static final field OFF Lcom/anectico/sdk/AnecticoLogLevel;
+	public static final field WARN Lcom/anectico/sdk/AnecticoLogLevel;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/anectico/sdk/AnecticoLogLevel;
+	public static fun values ()[Lcom/anectico/sdk/AnecticoLogLevel;
+}
+
+public final class com/anectico/sdk/AnecticoNotConfiguredException : java/lang/IllegalStateException {
+}
+
+public final class com/anectico/sdk/AnecticoOptions {
+	public synthetic fun <init> (Lcom/anectico/sdk/AnecticoOptions$Builder;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun getApiKey ()Ljava/lang/String;
+	public final fun getBreadcrumbCapacity ()I
+	public final fun getCaptureApiKey ()Ljava/lang/String;
+	public final fun getDeliveryApiKey ()Ljava/lang/String;
+	public final fun getDist ()Ljava/lang/String;
+	public final fun getEnableCrashReporting ()Z
+	public final fun getEndpoint ()Ljava/lang/String;
+	public final fun getEnvironment ()Ljava/lang/String;
+	public final fun getErrorsSampleRate ()D
+	public final fun getFlushAt ()I
+	public final fun getFlushInterval-UwyO8pc ()J
+	public final fun getFlushIntervalMillis ()J
+	public final fun getLogLevel ()Lcom/anectico/sdk/AnecticoLogLevel;
+	public final fun getMaxQueueSize ()I
+	public final fun getMaxStackTraceFrames ()I
+	public final fun getProjectId ()Ljava/lang/String;
+	public final fun getRelease ()Ljava/lang/String;
+	public final fun getServiceName ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/AnecticoOptions$Builder {
+	public fun <init> (Ljava/lang/String;)V
+	public final fun breadcrumbCapacity (I)Lcom/anectico/sdk/AnecticoOptions$Builder;
+	public final fun build ()Lcom/anectico/sdk/AnecticoOptions;
+	public final fun captureApiKey (Ljava/lang/String;)Lcom/anectico/sdk/AnecticoOptions$Builder;
+	public final fun deliveryApiKey (Ljava/lang/String;)Lcom/anectico/sdk/AnecticoOptions$Builder;
+	public final fun dist (Ljava/lang/String;)Lcom/anectico/sdk/AnecticoOptions$Builder;
+	public final fun enableCrashReporting (Z)Lcom/anectico/sdk/AnecticoOptions$Builder;
+	public final fun endpoint (Ljava/lang/String;)Lcom/anectico/sdk/AnecticoOptions$Builder;
+	public final fun environment (Ljava/lang/String;)Lcom/anectico/sdk/AnecticoOptions$Builder;
+	public final fun errorsSampleRate (D)Lcom/anectico/sdk/AnecticoOptions$Builder;
+	public final fun flushAt (I)Lcom/anectico/sdk/AnecticoOptions$Builder;
+	public final fun flushIntervalMillis (J)Lcom/anectico/sdk/AnecticoOptions$Builder;
+	public final fun getApiKey ()Ljava/lang/String;
+	public final fun getBreadcrumbCapacity ()I
+	public final fun getCaptureApiKey ()Ljava/lang/String;
+	public final fun getDeliveryApiKey ()Ljava/lang/String;
+	public final fun getDist ()Ljava/lang/String;
+	public final fun getEnableCrashReporting ()Z
+	public final fun getEndpoint ()Ljava/lang/String;
+	public final fun getEnvironment ()Ljava/lang/String;
+	public final fun getErrorsSampleRate ()D
+	public final fun getFlushAt ()I
+	public final fun getFlushInterval-UwyO8pc ()J
+	public final fun getLogLevel ()Lcom/anectico/sdk/AnecticoLogLevel;
+	public final fun getMaxQueueSize ()I
+	public final fun getMaxStackTraceFrames ()I
+	public final fun getProjectId ()Ljava/lang/String;
+	public final fun getRelease ()Ljava/lang/String;
+	public final fun getServiceName ()Ljava/lang/String;
+	public final fun logLevel (Lcom/anectico/sdk/AnecticoLogLevel;)Lcom/anectico/sdk/AnecticoOptions$Builder;
+	public final fun maxQueueSize (I)Lcom/anectico/sdk/AnecticoOptions$Builder;
+	public final fun maxStackTraceFrames (I)Lcom/anectico/sdk/AnecticoOptions$Builder;
+	public final fun projectId (Ljava/lang/String;)Lcom/anectico/sdk/AnecticoOptions$Builder;
+	public final fun release (Ljava/lang/String;)Lcom/anectico/sdk/AnecticoOptions$Builder;
+	public final fun serviceName (Ljava/lang/String;)Lcom/anectico/sdk/AnecticoOptions$Builder;
+	public final fun setBreadcrumbCapacity (I)V
+	public final fun setCaptureApiKey (Ljava/lang/String;)V
+	public final fun setDeliveryApiKey (Ljava/lang/String;)V
+	public final fun setDist (Ljava/lang/String;)V
+	public final fun setEnableCrashReporting (Z)V
+	public final fun setEndpoint (Ljava/lang/String;)V
+	public final fun setEnvironment (Ljava/lang/String;)V
+	public final fun setErrorsSampleRate (D)V
+	public final fun setFlushAt (I)V
+	public final fun setFlushInterval-LRDsOJo (J)V
+	public final fun setLogLevel (Lcom/anectico/sdk/AnecticoLogLevel;)V
+	public final fun setMaxQueueSize (I)V
+	public final fun setMaxStackTraceFrames (I)V
+	public final fun setProjectId (Ljava/lang/String;)V
+	public final fun setRelease (Ljava/lang/String;)V
+	public final fun setServiceName (Ljava/lang/String;)V
+}
+
+public final class com/anectico/sdk/AnecticoPropagation {
+	public static final field BAGGAGE_DISTINCT_ID_KEY Ljava/lang/String;
+	public static final field INSTANCE Lcom/anectico/sdk/AnecticoPropagation;
+	public static final fun apply (Ljava/net/HttpURLConnection;)V
+}
+
+public final class com/anectico/sdk/AnecticoUser {
+	public synthetic fun <init> (Lcom/anectico/sdk/AnecticoUser$Builder;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getEmail ()Ljava/lang/String;
+	public final fun getId ()Ljava/lang/String;
+	public final fun getIpAddress ()Ljava/lang/String;
+	public final fun getSegment ()Ljava/lang/String;
+	public final fun getUsername ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/AnecticoUser$Builder {
+	public fun <init> ()V
+	public final fun build ()Lcom/anectico/sdk/AnecticoUser;
+	public final fun email (Ljava/lang/String;)Lcom/anectico/sdk/AnecticoUser$Builder;
+	public final fun getEmail ()Ljava/lang/String;
+	public final fun getId ()Ljava/lang/String;
+	public final fun getIpAddress ()Ljava/lang/String;
+	public final fun getSegment ()Ljava/lang/String;
+	public final fun getUsername ()Ljava/lang/String;
+	public final fun id (Ljava/lang/String;)Lcom/anectico/sdk/AnecticoUser$Builder;
+	public final fun ipAddress (Ljava/lang/String;)Lcom/anectico/sdk/AnecticoUser$Builder;
+	public final fun segment (Ljava/lang/String;)Lcom/anectico/sdk/AnecticoUser$Builder;
+	public final fun setEmail (Ljava/lang/String;)V
+	public final fun setId (Ljava/lang/String;)V
+	public final fun setIpAddress (Ljava/lang/String;)V
+	public final fun setSegment (Ljava/lang/String;)V
+	public final fun setUsername (Ljava/lang/String;)V
+	public final fun username (Ljava/lang/String;)Lcom/anectico/sdk/AnecticoUser$Builder;
+}
+
+public final class com/anectico/sdk/CaptureLevel {
+	public static final field DEBUG Ljava/lang/String;
+	public static final field ERROR Ljava/lang/String;
+	public static final field FATAL Ljava/lang/String;
+	public static final field INFO Ljava/lang/String;
+	public static final field INSTANCE Lcom/anectico/sdk/CaptureLevel;
+	public static final field TRACE Ljava/lang/String;
+	public static final field WARNING Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/CaptureOptions {
+	public fun <init> ()V
+	public fun <init> (Ljava/lang/String;)V
+	public synthetic fun <init> (Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getMessageId ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/DeliveryError {
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDropped ()I
+	public final fun getReason ()Lcom/anectico/sdk/DeliveryErrorReason;
+	public final fun getStatus ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class com/anectico/sdk/DeliveryErrorListener {
+	public abstract fun onDeliveryError (Lcom/anectico/sdk/DeliveryError;)V
+}
+
+public final class com/anectico/sdk/DeliveryErrorReason {
+	public static final field BAD_REQUEST Lcom/anectico/sdk/DeliveryErrorReason;
+	public static final field COLLECTION_DISABLED Lcom/anectico/sdk/DeliveryErrorReason;
+	public static final field Companion Lcom/anectico/sdk/DeliveryErrorReason$Companion;
+	public static final field FORBIDDEN Lcom/anectico/sdk/DeliveryErrorReason;
+	public static final field INVALID_EVENT Lcom/anectico/sdk/DeliveryErrorReason;
+	public static final field MIXED_REJECTION Lcom/anectico/sdk/DeliveryErrorReason;
+	public static final field NOT_FOUND Lcom/anectico/sdk/DeliveryErrorReason;
+	public static final field NOT_SERIALIZABLE Lcom/anectico/sdk/DeliveryErrorReason;
+	public static final field PAYLOAD_TOO_LARGE Lcom/anectico/sdk/DeliveryErrorReason;
+	public static final field QUEUE_OVERFLOW Lcom/anectico/sdk/DeliveryErrorReason;
+	public static final field QUOTA_EXCEEDED Lcom/anectico/sdk/DeliveryErrorReason;
+	public static final field REJECTED Lcom/anectico/sdk/DeliveryErrorReason;
+	public static final field RETRY_PENDING Lcom/anectico/sdk/DeliveryErrorReason;
+	public static final field UNAUTHORIZED Lcom/anectico/sdk/DeliveryErrorReason;
+	public static final field UNCERTAIN Lcom/anectico/sdk/DeliveryErrorReason;
+	public static final field UNPROCESSABLE Lcom/anectico/sdk/DeliveryErrorReason;
+	public static final field UNREACHABLE Lcom/anectico/sdk/DeliveryErrorReason;
+	public fun <init> (Ljava/lang/String;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/DeliveryErrorReason$Companion {
+}
+
+public final class com/anectico/sdk/DeliveryFailure {
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getCode ()Ljava/lang/String;
+	public final fun getHttpStatus ()Ljava/lang/Integer;
+	public final fun getRetryAfter-FghU774 ()Lkotlin/time/Duration;
+	public final fun getRetryAfterMillis ()Ljava/lang/Long;
+	public final fun getRetryable ()Z
+	public final fun getStatus ()Lcom/anectico/sdk/DeliveryStatus;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/DeliveryStatus {
+	public static final field ACCEPTED Lcom/anectico/sdk/DeliveryStatus;
+	public static final field BUSY Lcom/anectico/sdk/DeliveryStatus;
+	public static final field CANCELLED Lcom/anectico/sdk/DeliveryStatus;
+	public static final field CAPABILITY_UNAVAILABLE Lcom/anectico/sdk/DeliveryStatus;
+	public static final field CLOSED Lcom/anectico/sdk/DeliveryStatus;
+	public static final field Companion Lcom/anectico/sdk/DeliveryStatus$Companion;
+	public static final field EXPIRED Lcom/anectico/sdk/DeliveryStatus;
+	public static final field IDENTITY_UNAVAILABLE Lcom/anectico/sdk/DeliveryStatus;
+	public static final field INVALID_REQUEST Lcom/anectico/sdk/DeliveryStatus;
+	public static final field INVALID_RESPONSE Lcom/anectico/sdk/DeliveryStatus;
+	public static final field REFUSED Lcom/anectico/sdk/DeliveryStatus;
+	public static final field THROTTLED Lcom/anectico/sdk/DeliveryStatus;
+	public static final field TRANSPORT_ERROR Lcom/anectico/sdk/DeliveryStatus;
+	public static final field TYPE_MISMATCH Lcom/anectico/sdk/DeliveryStatus;
+	public static final field UNCONFIGURED Lcom/anectico/sdk/DeliveryStatus;
+	public static final field UNKNOWN Lcom/anectico/sdk/DeliveryStatus;
+	public fun <init> (Ljava/lang/String;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/DeliveryStatus$Companion {
+}
+
+public final class com/anectico/sdk/ErrorCaptureOptions {
+	public synthetic fun <init> (Lcom/anectico/sdk/ErrorCaptureOptions$Builder;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun getExtra ()Ljava/util/Map;
+	public final fun getFingerprint ()Ljava/util/List;
+	public final fun getLevel ()Ljava/lang/String;
+	public final fun getTags ()Ljava/util/Map;
+	public final fun getUser ()Lcom/anectico/sdk/AnecticoUser;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/ErrorCaptureOptions$Builder {
+	public fun <init> ()V
+	public final fun build ()Lcom/anectico/sdk/ErrorCaptureOptions;
+	public final fun extra (Ljava/util/Map;)Lcom/anectico/sdk/ErrorCaptureOptions$Builder;
+	public final fun fingerprint (Ljava/util/List;)Lcom/anectico/sdk/ErrorCaptureOptions$Builder;
+	public final fun getExtra ()Ljava/util/Map;
+	public final fun getFingerprint ()Ljava/util/List;
+	public final fun getLevel ()Ljava/lang/String;
+	public final fun getTags ()Ljava/util/Map;
+	public final fun getUser ()Lcom/anectico/sdk/AnecticoUser;
+	public final fun level (Ljava/lang/String;)Lcom/anectico/sdk/ErrorCaptureOptions$Builder;
+	public final fun setExtra (Ljava/util/Map;)V
+	public final fun setFingerprint (Ljava/util/List;)V
+	public final fun setLevel (Ljava/lang/String;)V
+	public final fun setTags (Ljava/util/Map;)V
+	public final fun setUser (Lcom/anectico/sdk/AnecticoUser;)V
+	public final fun tags (Ljava/util/Map;)Lcom/anectico/sdk/ErrorCaptureOptions$Builder;
+	public final fun user (Lcom/anectico/sdk/AnecticoUser;)Lcom/anectico/sdk/ErrorCaptureOptions$Builder;
+}
+
+public final class com/anectico/sdk/ErrorCaptureOutcome {
+	public static final field Companion Lcom/anectico/sdk/ErrorCaptureOutcome$Companion;
+	public static final field QUEUED Lcom/anectico/sdk/ErrorCaptureOutcome;
+	public static final field REJECTED Lcom/anectico/sdk/ErrorCaptureOutcome;
+	public static final field SAMPLED Lcom/anectico/sdk/ErrorCaptureOutcome;
+	public static final field UNKNOWN Lcom/anectico/sdk/ErrorCaptureOutcome;
+	public fun <init> (Ljava/lang/String;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/ErrorCaptureOutcome$Companion {
+}
+
+public final class com/anectico/sdk/ErrorCaptureReason {
+	public static final field CLIENT_SAMPLING Lcom/anectico/sdk/ErrorCaptureReason;
+	public static final field Companion Lcom/anectico/sdk/ErrorCaptureReason$Companion;
+	public static final field DURABLE_SPOOL Lcom/anectico/sdk/ErrorCaptureReason;
+	public static final field EMPTY_MESSAGE Lcom/anectico/sdk/ErrorCaptureReason;
+	public static final field INVALID_ERROR_PAYLOAD Lcom/anectico/sdk/ErrorCaptureReason;
+	public static final field NOT_CONFIGURED Lcom/anectico/sdk/ErrorCaptureReason;
+	public static final field QUEUE_ADMISSION_FAILED Lcom/anectico/sdk/ErrorCaptureReason;
+	public static final field SPOOL_WRITE_FAILED Lcom/anectico/sdk/ErrorCaptureReason;
+	public fun <init> (Ljava/lang/String;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/ErrorCaptureReason$Companion {
+}
+
+public final class com/anectico/sdk/ErrorCaptureResult {
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getErrorId ()Ljava/lang/String;
+	public final fun getOutcome ()Lcom/anectico/sdk/ErrorCaptureOutcome;
+	public final fun getReason ()Lcom/anectico/sdk/ErrorCaptureReason;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/EventOutcome {
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getEvent ()Ljava/lang/String;
+	public final fun getField ()Ljava/lang/String;
+	public final fun getMessageId ()Ljava/lang/String;
+	public final fun getOutcome ()Lcom/anectico/sdk/EventOutcome$Outcome;
+	public final fun getReason ()Lcom/anectico/sdk/DeliveryErrorReason;
+	public final fun getRule ()Ljava/lang/String;
+	public final fun getStatus ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/EventOutcome$Outcome {
+	public static final field Companion Lcom/anectico/sdk/EventOutcome$Outcome$Companion;
+	public static final field DROPPED Lcom/anectico/sdk/EventOutcome$Outcome;
+	public static final field QUEUED Lcom/anectico/sdk/EventOutcome$Outcome;
+	public static final field REJECTED Lcom/anectico/sdk/EventOutcome$Outcome;
+	public static final field UNKNOWN Lcom/anectico/sdk/EventOutcome$Outcome;
+	public fun <init> (Ljava/lang/String;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/EventOutcome$Outcome$Companion {
+}
+
+public abstract interface class com/anectico/sdk/EventOutcomeListener {
+	public abstract fun onEventOutcome (Lcom/anectico/sdk/EventOutcome;)V
+}
+
+public abstract interface annotation class com/anectico/sdk/ExperimentalReplayApi : java/lang/annotation/Annotation {
+}
+
+public final class com/anectico/sdk/FlagBooleanRead {
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getRead ()Lcom/anectico/sdk/FlagRead;
+	public final fun getReason ()Lcom/anectico/sdk/DeliveryStatus;
+	public final fun getUsedFallback ()Z
+	public final fun getValue ()Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/FlagBootstrap {
+	public fun <init> (Ljava/util/List;Ljava/lang/String;J)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDecisionJson ()Ljava/lang/String;
+	public final fun getGeneration ()J
+	public final fun getKeys ()Ljava/util/List;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/FlagCoverage {
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getComplete ()Z
+	public final fun getRequestedKeyCount ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/FlagDecision {
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getCoverage ()Lcom/anectico/sdk/FlagCoverage;
+	public final fun getDecisionContextId ()Ljava/lang/String;
+	public final fun getKey ()Ljava/lang/String;
+	public final fun getPayload ()Ljava/lang/Object;
+	public final fun getPayloadPresent ()Z
+	public final fun getState ()Lcom/anectico/sdk/FlagDecisionState;
+	public final fun getValue ()Lcom/anectico/sdk/FlagValue;
+	public fun hashCode ()I
+	public final fun isFallback ()Z
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/FlagDecisionState {
+	public static final field Companion Lcom/anectico/sdk/FlagDecisionState$Companion;
+	public static final field EVALUATED Lcom/anectico/sdk/FlagDecisionState;
+	public static final field EVALUATION_ERROR Lcom/anectico/sdk/FlagDecisionState;
+	public static final field UNAVAILABLE_FLAG Lcom/anectico/sdk/FlagDecisionState;
+	public fun <init> (Ljava/lang/String;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/FlagDecisionState$Companion {
+}
+
+public final class com/anectico/sdk/FlagRead {
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDecision ()Lcom/anectico/sdk/FlagDecision;
+	public final fun getExpiresAt ()Ljava/time/Instant;
+	public final fun getFailure ()Lcom/anectico/sdk/DeliveryFailure;
+	public final fun getKey ()Ljava/lang/String;
+	public final fun getPayload ()Ljava/lang/Object;
+	public final fun getPayloadPresent ()Z
+	public final fun getStatus ()Lcom/anectico/sdk/DeliveryStatus;
+	public final fun getValue ()Lcom/anectico/sdk/FlagValue;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/FlagReloadResult {
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getFailure ()Lcom/anectico/sdk/DeliveryFailure;
+	public final fun getStatus ()Lcom/anectico/sdk/DeliveryStatus;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract class com/anectico/sdk/FlagValue {
+	public fun equals (Ljava/lang/Object;)Z
+	public abstract fun getValue ()Ljava/lang/Object;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/FlagValue$BooleanValue : com/anectico/sdk/FlagValue {
+	public fun getValue ()Ljava/lang/Boolean;
+	public synthetic fun getValue ()Ljava/lang/Object;
+}
+
+public final class com/anectico/sdk/FlagValue$StringValue : com/anectico/sdk/FlagValue {
+	public synthetic fun getValue ()Ljava/lang/Object;
+	public fun getValue ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/FlagsClient {
+	public final fun bootstrap (Lcom/anectico/sdk/FlagBootstrap;)Lcom/anectico/sdk/FlagReloadResult;
+	public final fun getGeneration ()J
+	public final fun read (Ljava/lang/String;)Lcom/anectico/sdk/FlagRead;
+	public final fun read (Ljava/lang/String;Ljava/lang/String;)Lcom/anectico/sdk/FlagRead;
+	public static synthetic fun read$default (Lcom/anectico/sdk/FlagsClient;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lcom/anectico/sdk/FlagRead;
+	public final fun readBoolean (Ljava/lang/String;Z)Lcom/anectico/sdk/FlagBooleanRead;
+	public final fun readBoolean (Ljava/lang/String;ZLjava/lang/String;)Lcom/anectico/sdk/FlagBooleanRead;
+	public static synthetic fun readBoolean$default (Lcom/anectico/sdk/FlagsClient;Ljava/lang/String;ZLjava/lang/String;ILjava/lang/Object;)Lcom/anectico/sdk/FlagBooleanRead;
+	public final fun reload (Ljava/util/List;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public static synthetic fun reload$default (Lcom/anectico/sdk/FlagsClient;Ljava/util/List;Lkotlin/coroutines/Continuation;ILjava/lang/Object;)Ljava/lang/Object;
+	public final fun setProperties (Ljava/util/Map;)V
+	public final fun setProperties (Ljava/util/Map;Ljava/util/Map;)V
+	public static synthetic fun setProperties$default (Lcom/anectico/sdk/FlagsClient;Ljava/util/Map;Ljava/util/Map;ILjava/lang/Object;)V
+}
+
+public final class com/anectico/sdk/FlushResult {
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAccepted ()J
+	public final fun getDropped ()J
+	public final fun getLogs ()Lcom/anectico/sdk/SignalFlushResult;
+	public final fun getPending ()J
+	public final fun getProductEvents ()Lcom/anectico/sdk/SignalFlushResult;
+	public final fun getTraces ()Lcom/anectico/sdk/SignalFlushResult;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/FlushStatus {
+	public static final field ACCEPTED Lcom/anectico/sdk/FlushStatus;
+	public static final field Companion Lcom/anectico/sdk/FlushStatus$Companion;
+	public static final field PENDING Lcom/anectico/sdk/FlushStatus;
+	public static final field REJECTED Lcom/anectico/sdk/FlushStatus;
+	public static final field UNKNOWN Lcom/anectico/sdk/FlushStatus;
+	public fun <init> (Ljava/lang/String;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/FlushStatus$Companion {
+}
+
+public final class com/anectico/sdk/NativeReplayOptions$Builder {
+	public fun <init> ()V
+	public final fun build ()Lcom/anectico/sdk/NativeReplayOptions;
+	public final fun getAdapterId ()Ljava/lang/String;
+	public final fun getBlockRules ()Ljava/util/List;
+	public final fun getDeclaredLabels ()Ljava/util/Map;
+	public final fun getEnabled ()Z
+	public final fun getLimits ()Lcom/anectico/sdk/NativeReplayLimits;
+	public final fun getMaskRules ()Ljava/util/List;
+	public final fun getRedactLabel ()Lcom/anectico/sdk/ReplayLabelRedactor;
+	public final fun setAdapterId (Ljava/lang/String;)V
+	public final fun setBlockRules (Ljava/util/List;)V
+	public final fun setDeclaredLabels (Ljava/util/Map;)V
+	public final fun setEnabled (Z)V
+	public final fun setLimits (Lcom/anectico/sdk/NativeReplayLimits;)V
+	public final fun setMaskRules (Ljava/util/List;)V
+	public final fun setRedactLabel (Lcom/anectico/sdk/ReplayLabelRedactor;)V
+}
+
+public final class com/anectico/sdk/ReplaySubmission$Admitted : com/anectico/sdk/ReplaySubmission {
+	public final fun component1 ()I
+	public final fun component2 ()I
+	public final fun component3 ()I
+	public final fun component4 ()I
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getEventCount ()I
+	public final fun getFirstOrdinal ()I
+	public final fun getFrameCount ()I
+	public final fun getLastOrdinal ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/ReplaySubmission$Cancelled : com/anectico/sdk/ReplaySubmission {
+	public static final field INSTANCE Lcom/anectico/sdk/ReplaySubmission$Cancelled;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/ReplaySubmission$Refused : com/anectico/sdk/ReplaySubmission {
+	public final fun component1 ()Lcom/anectico/sdk/ReplayRefusal;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getReason ()Lcom/anectico/sdk/ReplayRefusal;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/ReplaySubmission$Unchanged : com/anectico/sdk/ReplaySubmission {
+	public static final field INSTANCE Lcom/anectico/sdk/ReplaySubmission$Unchanged;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/SignalFlushResult {
+	public synthetic fun <init> (JJJJJLjava/util/List;Ljava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAccepted ()J
+	public final fun getPending ()J
+	public final fun getRejected ()J
+	public final fun getSampled ()J
+	public final fun getStatus ()Lcom/anectico/sdk/FlushStatus;
+	public final fun getUnavailableReason ()Ljava/lang/String;
+	public final fun getUnknown ()J
+	public final fun getWarnings ()Ljava/util/List;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/SurveyAnswer {
+	public static final field Companion Lcom/anectico/sdk/SurveyAnswer$Companion;
+	public synthetic fun <init> (Ljava/lang/String;Ljava/util/List;Ljava/lang/String;Ljava/lang/Integer;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public static final fun choice (Ljava/lang/String;Ljava/util/List;)Lcom/anectico/sdk/SurveyAnswer;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getOptionIds ()Ljava/util/List;
+	public final fun getQuestionId ()Ljava/lang/String;
+	public final fun getRating ()Ljava/lang/Integer;
+	public final fun getText ()Ljava/lang/String;
+	public fun hashCode ()I
+	public static final fun rating (Ljava/lang/String;I)Lcom/anectico/sdk/SurveyAnswer;
+	public static final fun text (Ljava/lang/String;Ljava/lang/String;)Lcom/anectico/sdk/SurveyAnswer;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/SurveyAnswer$Companion {
+	public final fun choice (Ljava/lang/String;Ljava/util/List;)Lcom/anectico/sdk/SurveyAnswer;
+	public final fun rating (Ljava/lang/String;I)Lcom/anectico/sdk/SurveyAnswer;
+	public final fun text (Ljava/lang/String;Ljava/lang/String;)Lcom/anectico/sdk/SurveyAnswer;
+}
+
+public final class com/anectico/sdk/SurveyDeliveryResult {
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getFailure ()Lcom/anectico/sdk/DeliveryFailure;
+	public final fun getReceipt ()Lcom/anectico/sdk/SurveyReceipt;
+	public final fun getStatus ()Lcom/anectico/sdk/DeliveryStatus;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/SurveyOffer {
+	public final fun dismiss (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public final fun getQuestions ()Ljava/util/List;
+	public final fun getRevision ()J
+	public final fun getSurveyId ()Ljava/lang/String;
+	public final fun shown (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public final fun submit (Ljava/util/List;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/SurveyOffersResult {
+	public final fun getFailure ()Lcom/anectico/sdk/DeliveryFailure;
+	public final fun getOffers ()Ljava/util/List;
+	public final fun getStatus ()Lcom/anectico/sdk/DeliveryStatus;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/SurveyOption {
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getLabel ()Ljava/lang/String;
+	public final fun getOptionId ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/SurveyQuestion {
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getOptions ()Ljava/util/List;
+	public final fun getPrompt ()Ljava/lang/String;
+	public final fun getQuestionId ()Ljava/lang/String;
+	public final fun getRequired ()Z
+	public final fun getScale ()Lcom/anectico/sdk/SurveyScale;
+	public final fun getType ()Lcom/anectico/sdk/SurveyQuestionType;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/SurveyQuestionType {
+	public static final field Companion Lcom/anectico/sdk/SurveyQuestionType$Companion;
+	public static final field MULTIPLE_CHOICE Lcom/anectico/sdk/SurveyQuestionType;
+	public static final field OPEN_TEXT Lcom/anectico/sdk/SurveyQuestionType;
+	public static final field RATING Lcom/anectico/sdk/SurveyQuestionType;
+	public static final field SINGLE_CHOICE Lcom/anectico/sdk/SurveyQuestionType;
+	public fun <init> (Ljava/lang/String;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/SurveyQuestionType$Companion {
+}
+
+public final class com/anectico/sdk/SurveyReceipt {
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAt ()Ljava/time/Instant;
+	public final fun getReplayed ()Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/SurveyScale {
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getHighLabel ()Ljava/lang/String;
+	public final fun getLowLabel ()Ljava/lang/String;
+	public final fun getMax ()I
+	public final fun getMin ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anectico/sdk/SurveysClient {
+	public final fun eligible (Ljava/lang/String;)Z
+	public final fun offers (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public final fun setScreenPaths (Ljava/util/Map;)V
+}
+
+public final class com/anectico/sdk/okhttp/AnecticoInterceptor : okhttp3/Interceptor {
+	public fun <init> ()V
+	public fun intercept (Lokhttp3/Interceptor$Chain;)Lokhttp3/Response;
+}
+

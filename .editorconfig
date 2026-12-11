@@ -1,0 +1,5 @@
+[**/{NativeReplay*,HttpNativeReplay*,ReplayView*,ReplayCanary*}.kt]
+max_line_length = 120
+
+[sdk/**.{kt,kts}]
+max_line_length = 120
